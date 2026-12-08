@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "game": "Hogwarts: Another Destiny",
+  "latest_version": "0.12",
+  "release_type": "public",
+  "release_date": null,
+  "title": {
+    "ru": "Пролог",
+    "en": "Prologue",
+    "uk": "Пролог"
+  },
+  "description": {
+    "ru": "Первый публичный релиз Hogwarts: Another Destiny. Бесплатный пролог.",
+    "en": "The first public release of Hogwarts: Another Destiny. The free prologue.",
+    "uk": "Перший публічний реліз Hogwarts: Another Destiny. Безкоштовний пролог."
+  },
+  "release_url": "https://yerrinend.itch.io/hogwarts-another-destiny",
+  "support_url": "https://www.patreon.com/cw/HogwartsAnotherDestiny"
+}
